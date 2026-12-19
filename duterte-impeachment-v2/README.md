@@ -1,8 +1,8 @@
 # Predicting Senate votes in the Sara Duterte impeachment trial
 
-This is my final project for the NYU data science bootcamp. On 17 December 2026 the Philippine Senate convicted Vice President Sara Duterte, 15 votes to 4 with one abstention. I want to know whether a senator's vote can be predicted from their political bloc alone, or whether their electoral exposure adds anything. The short answer so far: the bloc explains the votes, and electoral exposure adds nothing.
+This is our final project for the NYU data science bootcamp. On 17 December 2026 the Philippine Senate convicted Vice President Sara Duterte, 15 votes to 4 with one abstention. We want to know whether a senator's vote can be predicted from their political bloc alone, or whether their electoral exposure adds anything. 
 
-The paper is in `reports/paper_draft.md`.
+The paper is in `reports/paper.md`.
 
 ## Repository layout
 
