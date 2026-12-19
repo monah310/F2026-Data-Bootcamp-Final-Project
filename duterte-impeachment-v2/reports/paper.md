@@ -49,6 +49,8 @@ All tables were transcribed by hand from published sources, listed in [`data/raw
 
 *Source: roll call as reported by GMA News (2026b) and Cebu Daily News (2026); bloc membership from Manila Bulletin (2026).*
 
+*Why surveys replace social-media posts.** Our first design measured electoral success with social-media sentiment and classified posts from the final week of the trial. We dropped both. Posts from that week were written after the vote, so they would leak the outcome, and API access to Reddit and YouTube was not in place before the deadline. Pollster releases measure the same electoral question from probability samples, so they replace post sentiment for model B and the exposure index. The cost is that neither pollster reports opinion on individual senators, so the post-level measure of public pressure is missing from the models (section 6).
+
 **Why opinion is context only.** Neither pollster reports opinion on the impeachment by senator or constituency, so opinion cannot be matched to individual votes. Regional splits still matter: in Mindanao about 70% said the allegations were not true.
 
 ![Figure 1](figures/eda_bloc_vote.png)
